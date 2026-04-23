@@ -1,0 +1,389 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    list-style: none;
+    color: rgb(50, 116, 19);
+
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+             /* navbar section */
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 20px;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a{
+    color: rgb(50, 116, 19);
+    font-weight: 600;
+    
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+}
+
+.nav_form{
+    position: relative;
+}
+
+.nav_form input{
+    background-color: rgb(211, 199, 199);
+    border: none;
+    width: 200px;
+    padding: 8px 30px 5px 5px;
+    border-radius: 30px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.nav_form i{
+    position:absolute;
+    top: 9px;
+    left: 10px;
+    color: rgb(50, 116, 19);
+    font-size: 15px;
+}
+
+ /* Hero section ---------------------------------------------------------------------------------------*/
+
+.hero{
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+.bgimage{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.bgfilter{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(2, 82, 2, 0.863);
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    opacity: 0.4;
+}
+/* overlay ------------------------------------------*/
+
+.overlay{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    position: absolute;top: 0; left: 0; right: 0; bottom: 0;
+}
+
+/* first overlay */
+.first_overlay img{
+    width: 200px;
+    height: 200px;
+    border: 12px solid white;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.first_overlay h4{
+   text-align: center;
+   color: white;
+}
+
+/* second overlay */
+.second_overlay img{
+    width: 200px;
+    height: 200px;
+    border: 12px solid white;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.second_overlay h4{
+   text-align: center;
+   color: white;
+}
+
+
+
+/* third overlay */
+.third_overlay img{
+    width: 200px;
+    height: 200px;
+    border: 12px solid white;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.third_overlay h4{
+    text-align: center;
+    color: white;
+}
+
+/* fourth overlay */
+.fourth_overlay img{
+    width: 200px;
+    height: 200px;
+    border: 12px solid white;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.fourth_overlay h4{
+    text-align: center;
+    color: white;
+}
+
+/* features-------------------------------------------------------------------------------------------- */
+
+.mother{
+    display: flex;
+}
+
+/* left section ------------------------------------------------*/
+.left{
+    width: 66%;
+    height: 700px;
+    margin: 20px 0px 20px 20px;
+}
+
+/* first feature --------------------------------------------------*/
+.first_f{
+    display: flex;
+    gap: 20px;
+    margin: 35px 0px 35px 20px;
+}
+
+.first_f img{
+    width: 500px;
+    height: 280px;
+    object-fit: cover;
+}
+.first_f p{
+    color: gray;
+}
+
+/* second feature */
+
+.second_f{
+    display: flex;
+    gap: 20px;
+    margin: 35px 0px 35px 20px;
+}
+
+.second_f img{
+    width: 500px;
+    height: 280px;
+    object-fit: cover;
+}
+.second_f p{
+    color: gray;
+}
+
+/* third feature */
+
+.third_f{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0px 20px 20px;
+}
+
+.img1{
+    border: 1px solid gray;
+    border-radius: 30px;
+    width: 45%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    margin-left: 20px;
+}
+.img1 img{
+    width: 320px;
+    height: 200px;
+
+}
+.img1 h4, p{
+    font-size: small;
+    padding-right: 2%;
+}
+.img1 p{
+    color: gray;
+}
+
+.img2{
+    border: 1px solid gray;
+    border-radius: 30px;
+    width: 45%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    margin-left: 20px;
+    margin-right: 0px;
+}
+.img2 img{
+    width: 320px;
+    height: 200px;
+}
+.img2 h4, p{
+    font-size: small;
+    padding-right: 25%;
+}
+.img2 p{
+    color: gray;
+}
+
+.zzz{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.zzz input{
+    width: 150px;
+    height: 25px;
+    border: none;
+    border-radius: 30px;
+    background-color: gray;
+    color: white;
+
+}
+
+.comment{
+    display: flex;
+    justify-content: space-between;
+}
+
+.comment .share{
+    color: gray;
+    display: flex;
+    gap: 20px;
+}
+
+
+
+/* right section ----------------------------------------------*/
+
+.right{
+    width: 34%;
+    background-color: rgb(240, 229, 231);
+    margin: 30px 20px 0px 20px;
+    padding: 20px;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    margin-bottom: 0;
+}
+
+.right h2{
+    color: gray;
+}
+
+.right form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: 30px;
+}
+
+.right .email{
+    text-align: center;
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 30px;
+    background-color: whitesmoke;
+}
+
+.right .sign{
+     text-align: center;
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(50, 116, 19);
+    color: white;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 35px;
+    margin-top: 30px;
+}
+
+.container .minicon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 0;
+}
+.container .minicon h4{
+    color: gray;
+}
+
+.container img{
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    border: none;
+    border-radius: 50%;
+}
+
+/* bottom ----------------------------------------------------------------------------------------------*/
+
+.bottom_container{
+    background-color: rgb(50, 116, 19);
+    
+}
+
+.bottom_container .minicon{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.bottom_container .minicon .icon_container{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom_container .minicon .icon{
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 30px;
+    background-color: white;
+    display: fles;
+    text-align: center; 
+    padding-top: 15px;   
+    font-size: 20px;
+}
+.bottom_container h2{
+    color: white;
+}
+
+
